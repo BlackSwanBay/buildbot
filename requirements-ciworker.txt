@@ -7,7 +7,7 @@ cffi==1.15.1;  python_version < "3.8"  # pyup: ignore
 cffi==1.17.1;  python_version >= "3.8"
 constantly==23.10.4; python_version >= "3.8"
 constantly==15.1.0; python_version < "3.8"  # pyup: ignore
-cryptography==43.0.3
+cryptography==44.0.1
 funcsigs==1.0.2
 hyperlink==21.0.0
 idna==3.10
@@ -22,7 +22,7 @@ pycparser==2.21;  python_version < "3.8" # pyup: ignore
 pycparser==2.22;  python_version >= "3.8"
 six==1.16.0
 Twisted==23.8.0;  python_version < "3.8" # pyup: ignore
-Twisted==24.10.0;  python_version >= "3.8"
+Twisted==25.5.0;  python_version >= "3.8"
 txaio==23.1.1
 typing-extensions==4.7.1;  python_version < "3.8" # pyup: ignore
 typing-extensions==4.12.2;  python_version >= "3.8"
